@@ -2,6 +2,9 @@
 name = "kbl"
 version = "0.1.0"
 description = "Terminal UI & controller for macOS keyboard backlight brightness"
+readme = "README.md"
+license = { text = "MIT" }
+keywords = ["macos", "keyboard-backlight", "tui", "textual", "corebrightness"]
 requires-python = ">=3.11"
 dependencies = [
     "textual>=0.80.0",

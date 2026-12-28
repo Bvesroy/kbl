@@ -4,7 +4,7 @@ Control your MacBook keyboard backlight with fine-grained precision (`0.5%` step
 
 ![kbl Terminal UI](docs/assets/kbl-tui.svg)
 
-## One-Click Install
+## Installation
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/Bvesroy/kbl/main/install.sh | bash
@@ -26,6 +26,22 @@ The installer:
 5. Installs and starts `~/Library/LaunchAgents/com.bves.kb-brightness-hotkey.plist` at login (`Aqua` session, no Dock icon)
 
 > **One-time macOS permission:** On first install, macOS requires Accessibility permission for `KB Brightness Hotkey.app` so `Cmd + F1` / `Cmd + F2` and Keys-Only Wake can listen for global key events. The installer opens **System Settings → Privacy & Security → Accessibility** and reveals the app in Finder if permission is not yet granted.
+
+## Usage
+
+Launch the animated Terminal UI:
+
+```bash
+kbl
+```
+
+Or check hardware & brightness telemetry as JSON:
+
+```bash
+kbl status
+```
+
+Use `Cmd + F1` (down 0.5%) and `Cmd + F2` (up 0.5%) anywhere in macOS.
 
 ## Features
 
