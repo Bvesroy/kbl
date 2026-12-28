@@ -1,0 +1,15 @@
+[project]
+name = "kbl"
+version = "0.1.0"
+description = "Terminal UI & controller for macOS keyboard backlight brightness"
+requires-python = ">=3.11"
+dependencies = [
+    "textual>=0.80.0",
+]
+
+[project.scripts]
+kbl = "kbl.app:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 220" role="img" aria-label="kbl architecture diagram">
+  <style>
+    .bg { fill: #0f172a; stroke: #1e293b; stroke-width: 1.5; }
+    .box { fill: #1e293b; stroke: #38bdf8; stroke-width: 1.5; }
+    .title { fill: #f8fafc; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 14px; font-weight: 700; }
+    .sub { fill: #94a3b8; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; }
+    .arrow { stroke: #38bdf8; stroke-width: 2; fill: none; marker-end: url(#m); }
+  </style>
+  <defs>
+    <marker id="m" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 z" fill="#38bdf8"/>
+    </marker>
+  </defs>
+  <rect class="bg" x="4" y="4" width="812" height="212" rx="12"/>
+  <rect class="box" x="28" y="34" width="210" height="72" rx="8"/>
+  <text class="title" x="44" y="62">kbl (Textual TUI)</text>
+  <text class="sub" x="44" y="84">Animated meter, profiles</text>
+
+  <rect class="box" x="28" y="124" width="210" height="72" rx="8"/>
+  <text class="title" x="44" y="152">KB Brightness Hotkey.app</text>
+  <text class="sub" x="44" y="174">Cmd+F1/F2, Keys-Only Wake</text>
+
+  <rect class="box" x="305" y="79" width="210" height="72" rx="8"/>
+  <text class="title" x="321" y="107">kb-brightness (Swift CLI)</text>
+  <text class="sub" x="321" y="129">get / set / idle / auto</text>
+
+  <rect class="box" x="582" y="79" width="210" height="72" rx="8"/>
+  <text class="title" x="598" y="107">CoreBrightness.framework</text>
+  <text class="sub" x="598" y="129">KeyboardBrightnessClient</text>
+
+  <path class="arrow" d="M238,70 L303,105"/>
+  <path class="arrow" d="M238,160 L303,125"/>
+  <path class="arrow" d="M515,115 L580,115"/>
+</svg>

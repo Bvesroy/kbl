@@ -1,0 +1,42 @@
+.gitsy/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+dist/
+build/
+.DS_Store
+*.app/
+
+# OS and editor noise
+Thumbs.db
+desktop.ini
+.Spotlight-V100
+.Trashes
+*.swp
+*.swo
+*~
+.idea/
+
+# Secrets and local configuration
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.json
+credentials.json
+.gitsy/learning/
+
+
+# Python
+venv/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.whl
+
