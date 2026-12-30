@@ -78,7 +78,7 @@ final class Daemon {
     var stepSize: Float = 0.005
     var keysOnlyWake = false
     var isKeysOnlyDimmed = false
-    var savedBrightness: Float = 0.5
+    var savedBrightness: Float = 0.005
     var idleTimerWork: DispatchWorkItem?
     var configWatcher: DispatchSourceFileSystemObject?
     var configDirWatcher: DispatchSourceFileSystemObject?
@@ -90,6 +90,10 @@ final class Daemon {
             exit(1)
         }
         self.engine = eng
+        let initial = eng.get()
+        if initial > 0.001 {
+            self.savedBrightness = initial
+        }
     }
 }
 
@@ -209,7 +213,7 @@ func handleKeyActivity() {
         guard d.keysOnlyWake else { return }
         if d.isKeysOnlyDimmed {
             d.isKeysOnlyDimmed = false
-            let target = d.savedBrightness > 0.001 ? d.savedBrightness : 0.5
+            let target = d.savedBrightness > 0.001 ? d.savedBrightness : 0.005
             d.engine.set(target, fadeMs: 0, keepIdleSuspended: true)
         }
         scheduleIdleFadeLocked()
